@@ -1,0 +1,7 @@
+[project]
+name = "gcp-data-warehouse"
+version = "0.1.0"
+description = "Portfolio project: GCP data warehouse with medallion architecture (bronze/silver/gold)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []

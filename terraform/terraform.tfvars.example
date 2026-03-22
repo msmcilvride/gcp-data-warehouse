@@ -1,0 +1,41 @@
+# Copy this file to terraform.tfvars and fill in your values.
+# terraform.tfvars is git-ignored and must never be committed — it contains
+# your billing account ID which is sensitive.
+#
+#   cp terraform.tfvars.example terraform.tfvars
+
+# ------------------------------------------------------------------
+# Required
+# ------------------------------------------------------------------
+
+# Your GCP billing account (format: XXXXXX-XXXXXX-XXXXXX).
+# Find yours with: gcloud billing accounts list
+billing_account_id = "XXXXXX-XXXXXX-XXXXXX"
+
+# Globally unique project ID (6–30 lowercase letters, digits, hyphens).
+# This becomes the permanent identifier for the GCP project.
+project_id = "your-project-id-here"
+
+# ------------------------------------------------------------------
+# Optional
+# ------------------------------------------------------------------
+
+# Human-readable display name for the project.
+# Defaults to project_id if left empty.
+project_name = "GCP Data Warehouse Demo"
+
+# Organization ID (format: numeric string).
+# Find yours with: gcloud organizations list
+# Leave blank for personal GCP accounts with no organization.
+org_id = ""
+
+# Folder ID (mutually exclusive with org_id).
+# Leave blank if using org_id or a personal account.
+folder_id = ""
+
+# BigQuery dataset location.
+# Use a multi-region value (US, EU) or a single region (us-central1).
+region = "US"
+
+# Environment label applied to all resources.
+environment = "dev"
