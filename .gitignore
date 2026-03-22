@@ -210,6 +210,7 @@ __marimo__/
 **/.terraform/
 **/terraform.tfstate
 **/terraform.tfstate.backup
+**/terraform.tfstate.*.backup
 **/terraform.tfvars
 !**/terraform.tfvars.example
 **/crash.log

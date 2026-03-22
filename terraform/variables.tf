@@ -57,5 +57,6 @@ variable "services" {
     "storage.googleapis.com",
     "cloudresourcemanager.googleapis.com",
     "iam.googleapis.com",
+    "pubsub.googleapis.com",
   ]
 }

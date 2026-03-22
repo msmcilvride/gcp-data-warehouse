@@ -4,4 +4,7 @@ version = "0.1.0"
 description = "Portfolio project: GCP data warehouse with medallion architecture (bronze/silver/gold)"
 readme = "README.md"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "google-cloud-pubsub>=2.21.0",
+    "faker>=25.0.0",
+]
